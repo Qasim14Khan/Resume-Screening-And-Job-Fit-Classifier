@@ -79,3 +79,9 @@ UpdatedResumeDataSet.csv, originally published on Kaggle. Our copy came from the
 ## Use of AI tools
 
 Parts of the code and documentation were written with help from Claude (Anthropic). The team reviewed, ran and tested the work, and is responsible for it.
+
+## Demo
+Demo video: Resume Screening & Job-Fit (Demo).mp4
+
+## Project Report
+Lab report: CCA_Project_Report.docx
